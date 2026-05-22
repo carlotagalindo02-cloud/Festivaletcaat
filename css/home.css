@@ -600,7 +600,7 @@ nav ul li a,
 }
 
 .newsletter-right input {
-  width: 95%;
+  width: 100%;
   height: 50px;
   border: 1px solid var(--marro-fosc);
   border-radius: 8px;
